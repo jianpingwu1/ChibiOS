@@ -16,7 +16,7 @@
 
 /**
  * @file    halconf.h
- * @brief   HAL configuration header for the GD32H73x_75x minimal template.
+ * @brief   HAL configuration header for the GD32H759I-EVAL board.
  *
  * @addtogroup HAL_CONF
  * @{

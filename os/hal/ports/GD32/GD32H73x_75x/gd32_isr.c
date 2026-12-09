@@ -122,7 +122,7 @@
  * (verified against the GD32H7 reference manual) before an .inc file can
  * be added here, following the same pattern as the EXTI/USART ones above.
  * DMA0/1 ISRs are handled inside gd32_dma.c (inlined, not via .inc files)
- * because the DMA driver is an independent LLD module like in STM32.
+ * because the DMA driver is an independent LLD module.
  * TIMER0/TIMER7 have split BRK/UP/TRG_CMT/CC vectors; only their CC
  * vector is wired up here for the ST driver, the others need additional
  * .inc files when a PWM/ICU driver is ported for them.

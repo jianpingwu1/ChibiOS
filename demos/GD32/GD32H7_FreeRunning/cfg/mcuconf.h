@@ -240,7 +240,7 @@
  * ST driver system settings.
  * Select TIMER4 as the free running ST source (OSAL_ST_MODE_FREERUNNING).
  * Requires CH_CFG_ST_TIMEDELTA!=0 in chconf.h. TIMER4 is a 32-bit general
- * purpose timer, mirroring STM32H7's use of TIM5, so the 1MHz system tick
+ * purpose timer, so the 1MHz system tick
  * (CH_CFG_ST_FREQUENCY 1000000) overflows 32 bits only after ~4295s.
  */
 #define GD32_ST_IRQ_PRIORITY                8

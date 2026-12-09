@@ -343,7 +343,7 @@ typedef uint32_t iopadid_t;
  * @brief   Sets a bits mask on a I/O port.
  * @details This function is implemented by writing the GPIO BOP register,
  *          the lower 16 bits of which set pins (upper 16 bits, left at 0
- *          here, clear pins - same encoding as STM32's BSRR).
+ *          here, clear pins).
  *
  * @param[in] port      port identifier
  * @param[in] bits      bits to be ORed on the specified port
