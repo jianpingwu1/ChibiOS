@@ -20,8 +20,8 @@
   <configuration_settings>
     <output_path>..</output_path>
   </configuration_settings>
-  <board_name>GD32H73x_75x Minimal Template</board_name>
-  <board_id>GD32_H73X_75X_MINIMAL</board_id>
+  <board_name>GD32H759I-EVAL</board_name>
+  <board_id>GD32_H759I_EVAL</board_id>
   <!-- Must match one of the case-sensitive macros checked by
        gd32h73x_75x.h (GD32H73X_75X or GD32H75E). -->
   <subtype>GD32H73X_75X</subtype>

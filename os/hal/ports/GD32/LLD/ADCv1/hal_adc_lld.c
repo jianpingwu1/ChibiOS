@@ -75,8 +75,8 @@ ADCDriver ADCD2;
  * @brief   Configuration used when a NULL one is passed to @p adcStart().
  */
 static const ADCConfig default_config = {
-  ADC_CALIBRATION_OFFSET_MISMATCH,
-  ADC_CALIBRATION_NUM8
+  ADC_CALIBRATION_OFFSET,
+  ADC_CALIBRATION_NUM1
 };
 
 /*===========================================================================*/

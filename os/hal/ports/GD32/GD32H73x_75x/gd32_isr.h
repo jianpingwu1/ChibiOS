@@ -113,7 +113,7 @@
 /*
  * USART/UART units.
  * @note    GD32H73x_75x has 8 USART/UART instances (USART0/1/2, UART3/4,
- *          USART5, UART6/7), unlike STM32H7xx which has up to 11. Vector
+ *          USART5, UART6/7). Vector
  *          offsets verified against the IRQn_Type enum in gd32h73x_75x.h
  *          (USART0_IRQn=37 ... UART7_IRQn=83).
  */

@@ -162,7 +162,7 @@ void _pal_lld_enablepadevent(ioportid_t port,
   padmask = 1U << (uint32_t)pad;
 
   /* Multiple channel setting of the same channel not allowed, first disable
-     it. This is done because on GD32, like on STM32, the same channel
+     it. This is done because on GD32 the same channel
      cannot be mapped on multiple ports.*/
   osalDbgAssert(((EXTI_RTEN0 & padmask) == 0U) &&
                 ((EXTI_FTEN0 & padmask) == 0U), "channel already in use");

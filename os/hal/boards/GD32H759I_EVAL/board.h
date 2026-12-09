@@ -30,8 +30,8 @@
 /*
  * Board identifier.
  */
-#define BOARD_GD32_H73X_75X_MINIMAL
-#define BOARD_NAME                  "GD32H73x_75x Minimal Template"
+#define BOARD_GD32_H759I_EVAL
+#define BOARD_NAME                  "GD32H759I-EVAL"
 
 /*
  * Board oscillators-related settings.
